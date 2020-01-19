@@ -1,10 +1,9 @@
 ## Guidelines
 
-* Commit directly to `master`
+* Commit directly to `master`.
 * Keep a linear history (no `git merge --no-ff`)
-* Every entry should exist in its own Markdown file and appropriate folder
-* [Use the imperative mood in the subject line of each commit message](https://chris.beams.io/posts/git-commit/#imperative)
-* Bonus: adhere to all [good practices](https://chris.beams.io/posts/git-commit/) for writing a commit message
+* Every entry should exist in its own Markdown file and appropriate folder. Each Markdown file should have a name adhering to `Entry_<entry-number>.md`, for instance, Entry_5.md. The folder of each member should be composed by their first name followed by ther last name, e.g.: "Hernán Cervera".
+* The structure of each commit message should be the following: `(Write | Edit) <name>'s entry #<entry-number>`. For example, "Write Hernán's entry #5" or "Edit Elena's entry #2".
 
 ## ¿Need help with Markdown?
 
