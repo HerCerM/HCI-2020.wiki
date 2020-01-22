@@ -1,4 +1,4 @@
-## Guidelines
+## Reflective diaries guidelines
 
 * Commit directly to `master`.
 * Keep a linear history (no `git merge --no-ff`)
